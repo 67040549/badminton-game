@@ -1,0 +1,6 @@
+{
+  "name": "แบดมินตันแชมป์",
+  "description": "เกมแข่งกีฬาแบดมินตัน 2D แสนสนุก เลือกความยากได้ 3 ระดับ แข่งถึง 21 แต้ม รองรับทั้งคีย์บอร์ดและหน้าจอสัมผัส",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
